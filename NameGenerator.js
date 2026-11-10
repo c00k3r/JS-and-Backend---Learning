@@ -1,0 +1,49 @@
+function adjective(){
+    let a = "Crazy"
+    let b = "Amazing"
+    let c = "Fire"
+ 
+    let d = Math.floor(Math.random()*3)
+    if(d==0){
+        return a;
+    }
+    else if(d==1){
+        return b;
+    }
+    else {
+        return c;
+    }
+}
+function shopName(){
+    let a = "Engine"
+    let b = "Foods"
+    let c = "Garments"
+
+    let d = Math.floor(Math.random()*3)
+    if(d==0){
+        return a;
+    }
+    else if(d==1){
+        return b;
+    }
+    else{
+        return c;
+    }
+}
+function anotherWord(){
+    let a = "Bros"
+    let b = "Limited"
+    let c = "hub";
+    let d  = Math.floor(Math.random()*3)
+        if(d==0){
+            return a;
+        } else if(d==1){
+            return b;
+        }
+       else{
+        return c;
+       }
+}
+
+console.log("Business Name\n", adjective(),shopName(),anotherWord());
+
