@@ -19,10 +19,10 @@ This repository contains the code I write while learning JavaScript, starting wi
 | # | Topic | Status |
 |---|---|---|
 | 01 | Variables and Data Types | Done |
-| 02 | Operators and Type Conversion | ⬜ Upcoming |
-| 03 | Conditional Statements | ⬜ Upcoming |
+| 02 | Operators and Type Conversion | Done |
+| 03 | Conditional Statements | Done |
 | 04 | Loops and Iterations | Done |
-| 05 | Functions and Arrow Functions | ⬜ Upcoming |
+| 05 | Functions and Arrow Functions | Done |
 | 06 | Arrays and Array Methods | Done |
 | 07 | Objects and Object Methods | ⬜ Upcoming |
 | 08 | Scope and Closures | ⬜ Upcoming |
