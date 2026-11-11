@@ -18,12 +18,12 @@ This repository contains the code I write while learning JavaScript, starting wi
 
 | # | Topic | Status |
 |---|---|---|
-| 01 | Variables and Data Types | 🟡 In Progress |
+| 01 | Variables and Data Types | Done |
 | 02 | Operators and Type Conversion | ⬜ Upcoming |
 | 03 | Conditional Statements | ⬜ Upcoming |
-| 04 | Loops and Iterations | ⬜ Upcoming |
+| 04 | Loops and Iterations | Done |
 | 05 | Functions and Arrow Functions | ⬜ Upcoming |
-| 06 | Arrays and Array Methods | ⬜ Upcoming |
+| 06 | Arrays and Array Methods | Done |
 | 07 | Objects and Object Methods | ⬜ Upcoming |
 | 08 | Scope and Closures | ⬜ Upcoming |
 | 09 | ES6+ Features | ⬜ Upcoming |
