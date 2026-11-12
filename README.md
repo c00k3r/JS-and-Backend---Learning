@@ -18,12 +18,12 @@ This repository contains the code I write while learning JavaScript, starting wi
 
 | # | Topic | Status |
 |---|---|---|
-| 01 | Variables and Data Types | 🟡 In Progress |
-| 02 | Operators and Type Conversion | ⬜ Upcoming |
-| 03 | Conditional Statements | ⬜ Upcoming |
-| 04 | Loops and Iterations | ⬜ Upcoming |
-| 05 | Functions and Arrow Functions | ⬜ Upcoming |
-| 06 | Arrays and Array Methods | ⬜ Upcoming |
+| 01 | Variables and Data Types | Done |
+| 02 | Operators and Type Conversion | Done |
+| 03 | Conditional Statements | Done |
+| 04 | Loops and Iterations | Done |
+| 05 | Functions and Arrow Functions | Done |
+| 06 | Arrays and Array Methods | Done |
 | 07 | Objects and Object Methods | ⬜ Upcoming |
 | 08 | Scope and Closures | ⬜ Upcoming |
 | 09 | ES6+ Features | ⬜ Upcoming |
@@ -32,7 +32,7 @@ This repository contains the code I write while learning JavaScript, starting wi
 | 12 | Asynchronous JavaScript | ⬜ Upcoming |
 | 13 | Promises and Async/Await | ⬜ Upcoming |
 | 14 | Fetch API and HTTP Requests | ⬜ Upcoming |
-| 15 | JavaScript Practice Problems | ⬜ Upcoming |
+| 15 | JavaScript Practice Problems | In progress |
 
 *Progress will be updated as I work through each topic.*
 
