@@ -6,4 +6,9 @@ console.log("Moksh");
 //boxes[2].style.backgroundColor = "red";
 
 //document.getElementById("red").style.backgroundColor = "red";
-document.querySelector(".box").style.backgroundColor = "red";
+//document.querySelector(".box").style.backgroundColor = "red";
+console.log(document.querySelectorAll(".box"))
+
+document.querySelectorAll(".box").forEach(e=>{
+    e.style.backgroungColor = "green";
+})
