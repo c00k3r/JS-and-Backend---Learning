@@ -27,7 +27,7 @@ This repository contains the code I write while learning JavaScript, starting wi
 | 07 | Objects and Object Methods | ⬜ Upcoming |
 | 08 | Scope and Closures | ⬜ Upcoming |
 | 09 | ES6+ Features | ⬜ Upcoming |
-| 10 | DOM Manipulation | ⬜ Upcoming |
+| 10 | DOM Manipulation | Done |
 | 11 | Events and Event Handling | ⬜ Upcoming |
 | 12 | Asynchronous JavaScript | ⬜ Upcoming |
 | 13 | Promises and Async/Await | ⬜ Upcoming |
@@ -63,7 +63,7 @@ The directory structure will evolve as I explore more JavaScript concepts.
 - **Language:** JavaScript
 - **Code Editor:** Visual Studio Code
 - **Runtime:** Node.js
-- **Browser:** Firefox / Chrome
+- **Browser:** Brave
 - **Version Control:** Git & GitHub
 
 ## 📈 Learning Approach
