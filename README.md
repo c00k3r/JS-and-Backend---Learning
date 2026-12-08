@@ -24,7 +24,7 @@ This repository contains the code I write while learning JavaScript, starting wi
 | 04 | Loops and Iterations | Done |
 | 05 | Functions and Arrow Functions | Done |
 | 06 | Arrays and Array Methods | Done |
-| 07 | Objects and Object Methods | ⬜ Upcoming |
+| 07 | Objects and Object Methods | Done |
 | 08 | Scope and Closures | ⬜ Upcoming |
 | 09 | ES6+ Features | ⬜ Upcoming |
 | 10 | DOM Manipulation | Done |
