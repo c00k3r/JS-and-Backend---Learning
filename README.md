@@ -28,9 +28,9 @@ This repository contains the code I write while learning JavaScript, starting wi
 | 08 | Scope and Closures | ⬜ Upcoming |
 | 09 | ES6+ Features | ⬜ Upcoming |
 | 10 | DOM Manipulation | Done |
-| 11 | Events and Event Handling | ⬜ Upcoming |
+| 11 | Events and Event Handling | Done |
 | 12 | Asynchronous JavaScript | ⬜ Upcoming |
-| 13 | Promises and Async/Await | ⬜ Upcoming |
+| 13 | Promises and Async/Await | Done |
 | 14 | Fetch API and HTTP Requests | ⬜ Upcoming |
 | 15 | JavaScript Practice Problems | In progress |
 
