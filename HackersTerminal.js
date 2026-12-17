@@ -33,3 +33,37 @@ styles.textContent = `
     .terminal-dots { animation: none; }
   }
 `;
+document.head.append(styles);
+
+const terminal = document.createElement("section");
+terminal.id = "terminal";
+terminal.setAttribute("role", "log");
+terminal.setAttribute("aria-label", "Hacking simulator");
+document.body.append(terminal);
+
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function runSimulation() {
+  for (const message of messages) {
+    const line = document.createElement("p");
+    line.textContent = message;
+
+    const dots = document.createElement("span");
+    dots.className = "terminal-dots";
+    dots.textContent = "...";
+    dots.setAttribute("aria-hidden", "true");
+
+    line.append(dots);
+    terminal.append(line);
+
+    // Wait 1–3 seconds before completing this line.
+    await wait(1000 + Math.floor(Math.random() * 2001));
+    dots.classList.remove("terminal-dots");
+  }
+
+  const done = document.createElement("p");
+  done.textContent = "Simulation complete.";
+  terminal.append(done);
+}
+
+runSimulation();
