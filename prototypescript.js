@@ -41,7 +41,6 @@ class Lion extends Animal {
         console.log("Kha raha hoon roar")
     }
 }
-
 let a = new Animal("Bunny");
 console.log(a)
 
