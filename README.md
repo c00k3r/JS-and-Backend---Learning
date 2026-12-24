@@ -26,7 +26,7 @@ This repository contains the code I write while learning JavaScript, starting wi
 | 06 | Arrays and Array Methods | Done |
 | 07 | Objects and Object Methods | Done |
 | 08 | Scope and Closures | Done |
-| 09 | ES6+ Features | ⬜ Upcoming |
+| 09 | ES6+ Features | Done |
 | 10 | DOM Manipulation | Done |
 | 11 | Events and Event Handling | Done |
 | 12 | Asynchronous JavaScript | Done |
