@@ -32,7 +32,7 @@ This repository contains the code I write while learning JavaScript, starting wi
 | 12 | Asynchronous JavaScript | Done |
 | 13 | Promises and Async/Await | Done |
 | 14 | Fetch API and HTTP Requests | ⬜ Upcoming |
-| 15 | JavaScript Practice Problems | In progress |
+| 15 | JavaScript Practice Problems | Done |
 
 *Progress will be updated as I work through each topic.*
 
