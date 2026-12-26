@@ -8,7 +8,6 @@ This repository contains the code I write while learning JavaScript, starting wi
 
 - Build a strong foundation in JavaScript.
 - Understand core programming concepts through practical implementation.
-- Explore modern JavaScript (ES6+).
 - Strengthen problem-solving and logical thinking.
 - Learn DOM manipulation and browser interactions.
 - Understand asynchronous JavaScript and API handling.
