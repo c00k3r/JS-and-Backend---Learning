@@ -1,45 +1,28 @@
-# JavaScript Learning 🚀
+# JS and Backend Learning 🚀
 
-A personal repository documenting my journey of learning JavaScript through hands-on practice, coding exercises, experimentation, and problem-solving.
+My practice repo for learning JavaScript and moving from browser-side code to backend development with Node.js. I’m following CodeWithHarry’s [Sigma Web Development Course](https://github.com/CodeWithHarry/Sigma-Web-Dev-Course) and using this repo to keep the exercises and experiments I write along the way.
 
-This repository contains the code I write while learning JavaScript, starting with the fundamentals and gradually progressing towards advanced concepts and modern JavaScript development.
+## 📚 Learning Progress
 
-## 🎯 Objectives
-
-- Build a strong foundation in JavaScript.
-- Understand core programming concepts through practical implementation.
-- Strengthen problem-solving and logical thinking.
-- Learn DOM manipulation and browser interactions.
-- Understand asynchronous JavaScript and API handling.
-- Build a foundation for frontend development with React and backend development with Node.js.
-
-## 📚 Topics Covered
-
-| # | Topic | Status |
-|---|---|---|
-| 01 | Variables and Data Types | Done |
-| 02 | Operators and Type Conversion | Done |
-| 03 | Conditional Statements | Done |
-| 04 | Loops and Iterations | Done |
-| 05 | Functions and Arrow Functions | Done |
-| 06 | Arrays and Array Methods | Done |
-| 07 | Objects and Object Methods | Done |
-| 08 | Scope and Closures | Done |
-| 09 | ES6+ Features | Done |
-| 10 | DOM Manipulation | Done |
-| 11 | Events and Event Handling | Done |
-| 12 | Asynchronous JavaScript | Done |
-| 13 | Promises and Async/Await | Done |
-| 14 | Fetch API and HTTP Requests | ⬜ Upcoming |
-| 15 | JavaScript Practice Problems | Done |
-
-*Progress will be updated as I work through each topic.*
+| Topic | Status |
+|---|---|
+| Variables, data types, operators, and type conversion | Done |
+| Conditionals, loops, and functions | Done |
+| Arrays, objects, scope, and closures | Done |
+| ES6+ syntax and arrow functions | Done |
+| DOM manipulation and event handling | Done |
+| Asynchronous JavaScript, promises, and async/await | Done |
+| JavaScript practice problems | Done |
+| Fetch API and HTTP requests | Up next |
+| Node.js modules and npm | Planned |
+| Express routing, middleware, and error handling | Planned |
+| REST APIs, input validation, and database integration | Planned |
+| Small backend project with API tests | Planned |
 
 ## 📁 Repository Structure
 
 ```text
-javascript-learning/
-│
+.
 ├── 01-basics/
 ├── 02-control-flow/
 ├── 03-functions/
@@ -49,46 +32,19 @@ javascript-learning/
 ├── 07-asynchronous-js/
 ├── 08-api-handling/
 ├── 09-practice-problems/
-│
 ├── script.js
 ├── .gitignore
 └── README.md
 ```
 
-The directory structure will evolve as I explore more JavaScript concepts.
+I’ll add backend folders as I start writing the corresponding exercises.
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tools
 
-- **Language:** JavaScript
-- **Code Editor:** Visual Studio Code
-- **Runtime:** Node.js
-- **Browser:** Brave
-- **Version Control:** Git & GitHub
+JavaScript · Node.js · Visual Studio Code · Brave DevTools · Git & GitHub
 
-## 📈 Learning Approach
+## 🌱 What I’m Building Toward
 
-- Write code while learning each concept.
-- Experiment with different approaches and implementations.
-- Solve practice problems to strengthen programming fundamentals.
-- Maintain organized code for future reference.
-- Gradually transition from basic exercises to practical projects.
+My next step is to use `fetch()` to call an API and handle both successful and failed responses. Then I want to build the other side: a small Express API that accepts requests, validates input, and returns clear responses. Once that works, I’ll add a database and tests for both normal requests and invalid input.
 
-## 🌱 What's Next?
-
-Once I establish a strong foundation in JavaScript, I plan to explore:
-
-- React.js
-- Node.js
-- Express.js
-- REST APIs
-- Full-stack web development
-
-## 📝 Note
-
-This repository serves as my personal JavaScript learning journal. It reflects my ongoing progress, experiments, practice implementations, and understanding of different programming concepts.
-
-Not every implementation is intended to be production-ready. The primary goal is to learn by writing, testing, experimenting, and improving.
-
----
-
-**Learning consistently. Building incrementally. Improving every day.**
+This is a learning journal, not a production app. I’m keeping the early exercises alongside later projects so I can revisit the basics and see how they carry over into backend code.
