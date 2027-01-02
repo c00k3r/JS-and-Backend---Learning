@@ -13,7 +13,7 @@ My practice repo for learning JavaScript and moving from browser-side code to ba
 | DOM manipulation and event handling | Done |
 | Asynchronous JavaScript, promises, and async/await | Done |
 | JavaScript practice problems | Done |
-| Fetch API and HTTP requests | Up next |
+| Fetch API and HTTP requests | Done |
 | Node.js modules and npm | Planned |
 | Express routing, middleware, and error handling | Planned |
 | REST APIs, input validation, and database integration | Planned |
